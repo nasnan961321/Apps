@@ -1,0 +1,115 @@
+{
+  "entities": {
+    "BirthdayRecord": {
+      "title": "BirthdayRecord",
+      "description": "A user-owned birthday record backed up to Cloud Firestore.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Authenticated owner UID matching request.auth.uid."
+        },
+        "name": {
+          "type": "string",
+          "description": "Full name of the person celebrating their birthday (1 to 80 characters)."
+        },
+        "birthDay": {
+          "type": "integer",
+          "description": "Day of month (1 to 31)."
+        },
+        "birthMonth": {
+          "type": "integer",
+          "description": "Month of year (1 to 12)."
+        },
+        "birthYear": {
+          "type": "integer",
+          "description": "Optional birth year (1900 to 2100). Omitted when unknown."
+        },
+        "relationship": {
+          "type": "string",
+          "enum": ["FAMILY", "FRIEND", "WORK", "OTHER"],
+          "description": "Relationship category tag."
+        },
+        "colorHex": {
+          "type": "string",
+          "description": "Hex accent color used for the Liquid Glass card aura."
+        },
+        "notes": {
+          "type": "string",
+          "description": "Optional gift ideas or personal notes (up to 300 characters)."
+        },
+        "reminderDaysBefore": {
+          "type": "integer",
+          "description": "Number of days before the birthday to highlight/remind (0 to 30)."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp set via FieldValue.serverTimestamp() upon creation; immutable."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp set via FieldValue.serverTimestamp() on create and update."
+        }
+      },
+      "required": [
+        "userId",
+        "name",
+        "birthDay",
+        "birthMonth",
+        "relationship",
+        "colorHex",
+        "reminderDaysBefore",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "BackupSummary": {
+      "title": "BackupSummary",
+      "description": "Metadata tracking the latest cloud backup snapshot for a user.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Authenticated owner UID matching request.auth.uid."
+        },
+        "birthdayCount": {
+          "type": "integer",
+          "description": "Total number of birthdays included in the latest backup (0 to 2000)."
+        },
+        "deviceName": {
+          "type": "string",
+          "description": "Device label that performed the backup (1 to 100 characters)."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp set via FieldValue.serverTimestamp() when first backup was created; immutable."
+        },
+        "lastBackupAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp set via FieldValue.serverTimestamp() on every backup."
+        }
+      },
+      "required": [
+        "userId",
+        "birthdayCount",
+        "deviceName",
+        "createdAt",
+        "lastBackupAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}/birthdays/{birthdayId}": {
+      "schema": { "$ref": "#/entities/BirthdayRecord" },
+      "description": "User-isolated subcollection storing backed-up birthday records."
+    },
+    "/users/{userId}/backup_meta/{metaId}": {
+      "schema": { "$ref": "#/entities/BackupSummary" },
+      "description": "User-isolated backup metadata summary document (metaId = 'summary')."
+    }
+  }
+}

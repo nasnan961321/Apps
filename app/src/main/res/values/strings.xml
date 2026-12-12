@@ -1,0 +1,126 @@
+<resources>
+    <string name="app_name">ميلادي</string>
+    <string name="app_tagline">أعياد ميلاد أحبائك بواجهة زجاجية خفيفة ونسخ احتياطي سحابي فوري</string>
+
+    <!-- Navigation -->
+    <string name="nav_upcoming">القادمة</string>
+    <string name="nav_calendar">الشهور</string>
+    <string name="nav_backup">السحابة</string>
+
+    <!-- Auth Screen -->
+    <string name="auth_title">مرحباً بك في ميلادي</string>
+    <string name="auth_subtitle">تتبّع أعياد الميلاد بخفة وأناقة زجاجية، مع ربط مباشر بحساب جوجل لحفظ نسختك الاحتياطية بضغطة زر.</string>
+    <string name="auth_feature_lightweight">خفيف وسريع يعمل فوراً حتى دون إنترنت</string>
+    <string name="auth_feature_glass">واجهة زجاجية متطورة بتقنية Liquid Glass</string>
+    <string name="auth_feature_backup">نسخ احتياطي واستعادة فورية عبر حساب جوجل</string>
+    <string name="auth_sign_in_google">المتابعة بحساب جوجل</string>
+    <string name="auth_signing_in">جارٍ الاتصال بحساب جوجل…</string>
+    <string name="auth_error_missing_config">تعذر العثور على إعدادات تسجيل الدخول بحساب جوجل.</string>
+    <string name="auth_error_generic">تعذر إتمام تسجيل الدخول. يرجى المحاولة مجدداً.</string>
+
+    <!-- Home / Upcoming -->
+    <string name="home_greeting">أعياد الميلاد</string>
+    <string name="home_search_hint">ابحث بالاسم أو الملاحظة…</string>
+    <string name="home_next_celebration">الاحتفال القادم</string>
+    <string name="home_today_celebration">عيد ميلاد اليوم</string>
+    <string name="home_days_left_today">اليوم!</string>
+    <string name="home_days_left_tomorrow">غداً</string>
+    <string name="home_days_left_two">بعد يومين</string>
+    <string name="home_days_left_plural">بعد %1$d أيام</string>
+    <string name="home_days_left_many">بعد %1$d يوماً</string>
+    <string name="home_turning_age">يتم %1$d عاماً</string>
+    <string name="home_section_today">اليوم</string>
+    <string name="home_section_soon">قريباً خلال 30 يوماً</string>
+    <string name="home_section_later">الأشهر القادمة</string>
+    <string name="home_empty_title">قائمة أعياد الميلاد فارغة</string>
+    <string name="home_empty_subtitle">أضف أول عيد ميلاد بالضغط على زر الإضافة بالأسفل، أو استعد نسختك الاحتياطية من حساب جوجل.</string>
+    <string name="home_add_first">إضافة عيد ميلاد</string>
+    <string name="home_cloud_restore_banner">لديك نسخة سحابية تحتوي على %1$d أعياد ميلاد</string>
+    <string name="home_restore_now">استعادة الآن</string>
+    <string name="home_no_search_results">لا توجد نتائج مطابقة لبحثك</string>
+    <string name="home_quick_backup_cd">نسخ احتياطي سريع لحساب جوجل</string>
+    <string name="home_add_birthday_cd">إضافة عيد ميلاد جديد</string>
+
+    <!-- Relationships -->
+    <string name="rel_all">الكل</string>
+    <string name="rel_family">العائلة</string>
+    <string name="rel_friend">الأصدقاء</string>
+    <string name="rel_work">العمل</string>
+    <string name="rel_other">أخرى</string>
+
+    <!-- Calendar / Months -->
+    <string name="months_title">تقويم الشهور</string>
+    <string name="months_subtitle">تصفح جميع أعياد الميلاد موزعة على أشهر السنة</string>
+    <string name="months_count_zero">لا يوجد</string>
+    <string name="months_count_one">1 عيد ميلاد</string>
+    <string name="months_count_many">%1$d أعياد ميلاد</string>
+    <string name="months_empty_selected">لا توجد أعياد ميلاد مسجلة في شهر %1$s</string>
+
+    <!-- Add / Edit Sheet -->
+    <string name="editor_title_add">إضافة عيد ميلاد</string>
+    <string name="editor_title_edit">تعديل البيانات</string>
+    <string name="editor_name_label">الاسم</string>
+    <string name="editor_name_hint">مثال: سارة أحمد</string>
+    <string name="editor_date_section">تاريخ الميلاد</string>
+    <string name="editor_day_label">اليوم</string>
+    <string name="editor_month_label">الشهر</string>
+    <string name="editor_year_label">السنة</string>
+    <string name="editor_include_year">تضمين سنة الميلاد لحساب العمر</string>
+    <string name="editor_relationship_label">الفئة</string>
+    <string name="editor_color_label">لون الإضاءة الزجاجية</string>
+    <string name="editor_reminder_label">تذكير مسبق</string>
+    <string name="editor_reminder_same_day">نفس اليوم</string>
+    <string name="editor_reminder_1d">قبل يوم</string>
+    <string name="editor_reminder_3d">قبل 3 أيام</string>
+    <string name="editor_reminder_7d">قبل أسبوع</string>
+    <string name="editor_notes_label">أفكار هدايا أو ملاحظات (اختياري)</string>
+    <string name="editor_notes_hint">مثال: يحب الكتب والقهوة المختصة…</string>
+    <string name="editor_save">حفظ</string>
+    <string name="editor_cancel">إلغاء</string>
+    <string name="editor_error_name">يرجى إدخال اسم صحيح (1 إلى 80 حرفاً)</string>
+    <string name="editor_error_date">يرجى اختيار تاريخ صحيح لهذا الشهر</string>
+    <string name="editor_error_year">يرجى إدخال سنة بين 1900 و 2100</string>
+
+    <!-- Detail Sheet -->
+    <string name="detail_age_now">العمر الحالي</string>
+    <string name="detail_turning">العمر القادم</string>
+    <string name="detail_zodiac">البرج الفلكي</string>
+    <string name="detail_next_weekday">يوم الاحتفال</string>
+    <string name="detail_notes_title">ملاحظات وأفكار الهدايا</string>
+    <string name="detail_share_wish">إرسال تهنئة</string>
+    <string name="detail_edit">تعديل</string>
+    <string name="detail_delete">حذف</string>
+    <string name="detail_delete_confirm_title">حذف عيد الميلاد؟</string>
+    <string name="detail_delete_confirm_msg">سيتم حذف سجل %1$s من الجهاز. اضغط على النسخ الاحتياطي لاحقاً لتحديث النسخة السحابية.</string>
+    <string name="detail_share_template">كل عام وأنت بخير يا %1$s! أتمنى لك عاماً سعيداً مليئاً بالفرح والنجاح.</string>
+
+    <!-- Cloud Backup Screen -->
+    <string name="backup_title">حساب جوجل والنسخ الاحتياطي</string>
+    <string name="backup_connected_badge">متصل بحساب جوجل</string>
+    <string name="backup_action_now">نسخ احتياطي الآن</string>
+    <string name="backup_action_running">جارٍ رفع النسخة الاحتياطية…</string>
+    <string name="backup_action_restore">استعادة من السحابة</string>
+    <string name="backup_action_restoring">جارٍ استعادة البيانات…</string>
+    <string name="backup_local_count">على الجهاز</string>
+    <string name="backup_cloud_count">في السحابة</string>
+    <string name="backup_last_time_label">آخر نسخة احتياطية</string>
+    <string name="backup_never">لم يتم النسخ بعد</string>
+    <string name="backup_status_synced">النسخة الاحتياطية محدثة بالكامل</string>
+    <string name="backup_status_pending">توجد تعديلات محلية بانتظار النسخ الاحتياطي</string>
+    <string name="backup_status_empty_cloud">اضغط الزر أعلاه لحفظ نسختك الاحتياطية الأولى في سحابة جوجل</string>
+    <string name="backup_success_toast">تم حفظ النسخة الاحتياطية بنجاح (%1$d أعياد ميلاد)</string>
+    <string name="backup_restore_success_toast">تمت استعادة %1$d أعياد ميلاد من حساب جوجل</string>
+    <string name="backup_restore_empty_toast">لا توجد أعياد ميلاد محفوظة في النسخة السحابية بعد</string>
+    <string name="backup_error_toast">تعذر إتمام العملية السحابية: %1$s</string>
+    <string name="backup_sign_out">تسجيل الخروج</string>
+    <string name="backup_device_label">الجهاز الأخير: %1$s</string>
+    <string name="backup_theme_title">مظهر الزجاج السائل</string>
+    <string name="backup_theme_midnight">ياقوتي ليلي</string>
+    <string name="backup_theme_aurora">أورورا سماوي</string>
+
+    <!-- Misc -->
+    <string name="close_cd">إغلاق</string>
+    <string name="clear_search_cd">مسح البحث</string>
+    <string name="profile_photo_cd">صورة حساب جوجل</string>
+    <string name="empty_art_cd">رسمة زجاجية لبالون احتفال</string>
+</resources>

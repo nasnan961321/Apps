@@ -1,0 +1,6 @@
+{
+  "name": "ميلادي",
+  "description": "تطبيق خفيف لمتابعة أعياد الميلاد بتصميم زجاجي Liquid Glass مع ربط حساب جوجل ونسخ احتياطي سحابي بضغطة زر.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
